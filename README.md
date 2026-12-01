@@ -26,6 +26,8 @@ https://anasarifnn.github.io/portofolio/
 - Menghubungkan repo lokal ke GitHub lewat `git remote`
 - Menayangkan website statis secara gratis menggunakan GitHub Pages
 - Memakai Live Server di VS Code untuk melihat perubahan langsung di browser
+- Mempelajari tentang link `<a href="">` dan menambahkan gambar `<img src>`
+- mempelajari formating dan quotations
 
 ## Sedang Dipelajari
 
